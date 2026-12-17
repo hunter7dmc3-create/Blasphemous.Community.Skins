@@ -1,0 +1,6 @@
+{
+  "id": "PENITENT_{HUN}_{SKIN_GOLD",
+  "name": "GOLDEN PENITENT",
+  "author": "HUNTER7777",
+  "version": "1.0.0"
+}
